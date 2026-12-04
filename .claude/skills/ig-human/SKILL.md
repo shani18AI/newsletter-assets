@@ -3,10 +3,12 @@ name: ig-human
 description: >-
   Strip the machine fingerprint out of any draft - em dashes, AI slop words,
   invisible watermark characters - and score it against a five-check detection
-  panel before it goes out. Use whenever text needs to sound human, when the
-  user says humanize, "does this sound like AI", "remove the em dashes",
-  "de-slop this", "this sounds like ChatGPT", or before any caption, script,
-  comment, reply or DM is shown to the user.
+  panel before it goes out. Instagram-only and English-only: use it for
+  English Instagram captions, Reel scripts, comments, replies or DMs, or when
+  another ig-* skill hands off a draft, or when the user explicitly asks for
+  /ig-human. Do not use it for Hebrew text, newsletters, LinkedIn, emails,
+  decks or general humanizing; the user's own humanizer and brand-voice
+  skills handle those.
 ---
 
 # ig-human
